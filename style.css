@@ -831,3 +831,6 @@ nav ul li a.active {
         display: none;
     }
 }
+.red-text {
+    color: #ff3333;
+}
